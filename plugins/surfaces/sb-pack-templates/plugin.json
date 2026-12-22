@@ -1,0 +1,16 @@
+{
+  "name": "sb-pack-templates",
+  "type": "surface",
+  "version": "0.1.0",
+  "core": ">=0.4 <0.5",
+  "description": "Sparse Markdown templates for meeting, research, ADR, postmortem, and experiment notes.",
+  "executes": false,
+  "permissions": {
+    "network": false,
+    "shell": false,
+    "paths": []
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Alrevion",
+  "failure_policy": "fail-open"
+}
