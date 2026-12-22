@@ -1,21 +1,21 @@
 # sb-pack-templates
 
-Набор из пяти Markdown-шаблонов для типовых сценариев: встречи, исследования, архитектурные решения (ADR), постмортемы и эксперименты.
+Five Markdown templates for common workflows: meetings, research, architectural decision records (ADRs), postmortems, and experiments.
 
-Это заготовки для заметок, а не готовые `verified`-записи. Скопируйте нужный шаблон, заполните поля и укажите источники в `src`.
+These are starting points for notes, not verified records. Copy the needed template, fill in the fields, and keep sources in `src`.
 
-## Что установится
+## What gets installed
 
-- `plugins/surfaces/sb-pack-templates/` — манифест и правила;
-- `templates/sb-pack-templates/meeting.md` — встреча;
-- `templates/sb-pack-templates/research.md` — исследование;
-- `templates/sb-pack-templates/adr.md` — архитектурное решение;
-- `templates/sb-pack-templates/postmortem.md` — постмортем;
-- `templates/sb-pack-templates/experiment.md` — эксперимент.
+- `plugins/surfaces/sb-pack-templates/` — plugin manifest and rules;
+- `templates/sb-pack-templates/meeting.md` — meeting;
+- `templates/sb-pack-templates/research.md` — research;
+- `templates/sb-pack-templates/adr.md` — architectural decision record;
+- `templates/sb-pack-templates/postmortem.md` — postmortem;
+- `templates/sb-pack-templates/experiment.md` — experiment.
 
-## Установка
+## Installation
 
-Из официального реестра SBP:
+From the official SBP registry:
 
 ```bash
 sb install alrevion/sb-pack-templates /path/to/vault
@@ -23,32 +23,32 @@ sb check /path/to/vault
 sb doctor /path/to/vault
 ```
 
-Можно установить локальный каталог вместо реестра:
+You can also install a local directory instead of the registry:
 
 ```bash
 sb install /path/to/sb-pack-templates /path/to/vault
 ```
 
-Release-архив также поддерживается через `sb install <url-to-tar.gz> /path/to/vault --sha256 <hash>`.
+A release archive is also supported through `sb install <url-to-tar.gz> /path/to/vault --sha256 <hash>`.
 
-## Как пользоваться
+## Usage
 
-1. Выберите шаблон под задачу и скопируйте его в новую заметку.
-2. Заполните только нужные поля; для встречи укажите участника, решения и задачи с `due`.
-3. Для ADR укажите контекст, альтернативы, последствия и `supersedes`, если решение заменяет старое.
+1. Choose a template for the task and copy it into a new note.
+2. Fill in only the fields you need; for a meeting, include participants, decisions, and action items with `due`.
+3. For an ADR, include context, alternatives, consequences, and `supersedes` when it replaces an earlier decision.
 
-Подробные правила и поля шаблонов: `plugins/**/USAGE.md`.
+Detailed rules and template fields: `plugins/**/USAGE.md`.
 
-## Важно
+## Important
 
-- Meeting: участники, дата, решения и action items с `due`.
-- Research: вопрос, источники, наблюдения и открытые вопросы.
-- ADR: контекст, решение, альтернативы, consequences и `supersedes`.
-- Postmortem: влияние, timeline, root cause и follow-ups.
-- Experiment: гипотеза, метод, данные, результат и следующий шаг.
+- Meeting: participants, date, decisions, and action items with `due`.
+- Research: question, sources, observations, and open questions.
+- ADR: context, decision, alternatives, consequences, and `supersedes`.
+- Postmortem: impact, timeline, root cause, and follow-ups.
+- Experiment: hypothesis, method, data, result, and next step.
 
-## Лицензия
+## License
 
 PolyForm Noncommercial License 1.0.0. Required Notice: Copyright (c) 2026 Alrevion
-(https://alrevion.com). Коммерческая лицензия: `COMMERCIAL-LICENSE.md`
+(https://alrevion.com). Commercial licensing: see `COMMERCIAL-LICENSE.md`
 (`team@alrevion.com`).

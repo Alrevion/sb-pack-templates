@@ -1,22 +1,22 @@
 # sb-pack-templates
 
-Набор из пяти Markdown-шаблонов для типовых сценариев: встречи, исследования, архитектурные решения (ADR), постмортемы и эксперименты.
+Five Markdown templates for common workflows: meetings, research, architectural decision records (ADRs), postmortems, and experiments.
 
-## Правила
+## Rules
 
-- Meeting: участники, дата, решения и action items с `due`.
-- Research: вопрос, источники, наблюдения и открытые вопросы.
-- ADR: контекст, решение, альтернативы, consequences и `supersedes`.
-- Postmortem: влияние, timeline, root cause и follow-ups.
-- Experiment: гипотеза, метод, данные, результат и следующий шаг.
+- Meeting: participants, date, decisions, and action items with `due`.
+- Research: question, sources, observations, and open questions.
+- ADR: context, decision, alternatives, consequences, and `supersedes`.
+- Postmortem: impact, timeline, root cause, and follow-ups.
+- Experiment: hypothesis, method, data, result, and next step.
 
-## Файлы
+## Files
 
-- `plugins/surfaces/sb-pack-templates/` — манифест и правила;
-- `templates/sb-pack-templates/meeting.md` — встреча;
-- `templates/sb-pack-templates/research.md` — исследование;
-- `templates/sb-pack-templates/adr.md` — архитектурное решение;
-- `templates/sb-pack-templates/postmortem.md` — постмортем;
-- `templates/sb-pack-templates/experiment.md` — эксперимент.
+- `plugins/surfaces/sb-pack-templates/` — plugin manifest and rules;
+- `templates/sb-pack-templates/meeting.md` — meeting;
+- `templates/sb-pack-templates/research.md` — research;
+- `templates/sb-pack-templates/adr.md` — architectural decision record;
+- `templates/sb-pack-templates/postmortem.md` — postmortem;
+- `templates/sb-pack-templates/experiment.md` — experiment.
 
-Пак декларативный: без исполняемого кода. Шаблоны и правила используются пользователем или агентом; автоматических записей в `memory/` нет.
+This is a declarative pack with no executable code. Users or agents apply the templates and rules; there are no automatic writes to `memory/`.
